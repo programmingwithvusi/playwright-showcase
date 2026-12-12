@@ -1,6 +1,7 @@
 name: CI / CD
 
 on:
+  workflow_dispatch: # deps-guard re-runs CI this way after it pushes a fix
   push:
     branches: [main]
   pull_request:
